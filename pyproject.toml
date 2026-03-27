@@ -18,4 +18,4 @@ dependencies = [
 ]
 
 [tool.setuptools]
-packages = ["backend", "backend.app", "backend.app.core", "backend.app.pipelines", "backend.app.tools", "backend.app.mcp"]
+packages = ["backend", "backend.app", "backend.app.core", "backend.app.datasources", "backend.app.pipelines", "backend.app.tools", "backend.app.mcp"]
